@@ -2,7 +2,12 @@ import * as React from 'react';
 import { NavigationContainer } from '@react-navigation/native';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import useStyles from './styles';
-import { SplashScreen, WelcomeScreen, UserScreen } from '@Views';
+import {
+  SplashScreen,
+  WelcomeScreen,
+  UserScreen,
+  KioskModeScreen
+} from '@Views';
 
 const Stack = createNativeStackNavigator();
 
@@ -23,6 +28,11 @@ const StackNavigator = () => {
           {...headerHidden}
         />
         <Stack.Screen name="User" component={UserScreen} />
+        <Stack.Screen
+          name="KioskMode"
+          component={KioskModeScreen}
+          {...headerHidden}
+        />
       </Stack.Navigator>
     </NavigationContainer>
   );
