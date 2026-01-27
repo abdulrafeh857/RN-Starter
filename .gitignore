@@ -62,6 +62,7 @@ yarn-error.log
 
 *.keystore
 !debug.keystore
+.kotlin/
 # built application files
 *.apk
 *.ap_
