@@ -1,3 +1,7 @@
+project.ext.react = [
+    enableHermes: true  // set to true to enable Hermes, false to disable
+]
+
 apply plugin: 'com.android.application'
 apply plugin: 'org.jetbrains.kotlin.android'
 apply plugin: 'com.facebook.react'
